@@ -26,5 +26,4 @@ Right now, I'm focused on writing clean, modular JavaScript and React applicatio
 
 ### Connect With Me
 
-** **GitHub:** [github.com/hamzabuilt](https://github.com/hamzabuilt)
 * **LinkedIn:** [linkedin.com/in/hamzabuilt](https://www.linkedin.com/in/hamzabuilt/)
